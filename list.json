@@ -508,12 +508,12 @@
         "category": "Groundwater",
         "docs": "https://deltares.github.io/imod-python/",
         "CI": 1,
-        "last_update": "2026-08-03T14:43:04",
+        "last_update": "2026-11-24T14:20:56",
         "pypi": "https://pypi.org/project/imod/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "legacy": ""
     },
     "WellApplication": {
@@ -885,12 +885,12 @@
         "category": "Statistics",
         "docs": "https://climate-indices.readthedocs.io/en/latest/",
         "CI": 0,
-        "last_update": "2026-11-03T23:12:30",
+        "last_update": "2026-11-25T05:58:53",
         "pypi": "https://pypi.org/project/Climate-indices/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "",
-        "version": "3.2.0",
+        "version": "3.3.0",
         "legacy": ""
     },
     "HydroLM": {
@@ -1011,12 +1011,12 @@
         "category": "Data Collection",
         "docs": "https://wetterdienst.readthedocs.io/",
         "CI": 0,
-        "last_update": "2026-11-21T15:47:23",
+        "last_update": "2026-11-28T17:02:30",
         "pypi": "https://pypi.org/project/Wetterdienst/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "https://anaconda.org/conda-forge/Wetterdienst",
-        "version": "0.194.0",
+        "version": "0.203.0",
         "legacy": ""
     },
     "Dataretrieval": {
@@ -1333,12 +1333,12 @@
         "category": "Unsaturated Zone",
         "docs": "zawadzkim.github.io/pySWAP/",
         "CI": 1,
-        "last_update": "2026-01-30T10:27:41",
+        "last_update": "2026-11-27T20:51:00",
         "pypi": "https://pypi.org/project/pyswap/",
         "doi_software": "https://doi.org/10.5281/zenodo.14884487",
         "doi_paper": "",
         "conda": "",
-        "version": "0.3.9",
+        "version": "0.3.11",
         "legacy": ""
     },
     "gwrefpy": {
