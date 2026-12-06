@@ -18,12 +18,12 @@
         "category": "Catchment Hydrology",
         "docs": "https://philippkraft.github.io/cmf/",
         "CI": 0,
-        "last_update": "2025-11-21T17:04:42",
+        "last_update": "2026-12-02T13:54:17",
         "pypi": "https://pypi.org/project/CMF/",
         "doi_software": "",
         "doi_paper": "https://doi.org/10.1016/j.envsoft.2010.12.009",
         "conda": "",
-        "version": "2.0.2",
+        "version": "2.0.2.post1",
         "legacy": ""
     },
     "VIC": {
@@ -382,12 +382,12 @@
         "category": "Meteorological tools",
         "docs": "https://pysteps.readthedocs.io/en/stable/",
         "CI": 1,
-        "last_update": "2026-08-14T10:16:34",
+        "last_update": "2026-12-04T16:57:39",
         "pypi": "https://pypi.org/project/PySteps/",
         "doi_software": "https://zenodo.org/badge/latestdoi/140263418",
         "doi_paper": "https://doi.org/10.5194/gmd-12-4185-2019",
         "conda": "https://anaconda.org/conda-forge/PySteps",
-        "version": "1.21.5",
+        "version": "2.0.0",
         "legacy": 0
     },
     "Evaporation": {
@@ -648,12 +648,12 @@
         "category": "Evaluation",
         "docs": "https://hydrostats.readthedocs.io/en/stable/",
         "CI": 0,
-        "last_update": "2025-12-22T18:27:07",
+        "last_update": "2026-12-04T23:42:28",
         "pypi": "https://pypi.org/project/Hydrostats/",
         "doi_software": "",
         "doi_paper": "https://doi.org/10.3390/hydrology5040066",
         "conda": "https://anaconda.org/conda-forge/Hydrostats",
-        "version": "1.0.0",
+        "version": "2.0.0",
         "legacy": ""
     },
     "htimeseries": {
@@ -871,12 +871,12 @@
         "category": "Evaluation",
         "docs": "https://hydroerr.readthedocs.io/en/stable/",
         "CI": 0,
-        "last_update": "2025-12-09T18:38:49",
+        "last_update": "2026-12-03T23:26:58",
         "pypi": "https://pypi.org/project/HydroErr/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "https://anaconda.org/conda-forge/HydroErr",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "legacy": ""
     },
     "Climate-indices": {
@@ -1025,12 +1025,12 @@
         "category": "Data Collection",
         "docs": "",
         "CI": 0,
-        "last_update": "2026-10-02T19:39:55",
+        "last_update": "2026-12-02T22:48:51",
         "pypi": "https://pypi.org/project/Dataretrieval/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "https://anaconda.org/conda-forge/Dataretrieval",
-        "version": "1.4.0",
+        "version": "1.5.0",
         "legacy": ""
     },
     "ESMPY": {
@@ -1123,12 +1123,12 @@
         "category": "Miscellaneous",
         "docs": "https://landlab.readthedocs.io/",
         "CI": 0,
-        "last_update": "2026-04-06T20:41:50",
+        "last_update": "2026-12-03T06:50:30",
         "pypi": "https://pypi.org/project/Landlab/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "https://anaconda.org/conda-forge/Landlab",
-        "version": "2.11.0",
+        "version": "2.12.0",
         "legacy": ""
     },
     "EFlowCalc": {
@@ -1333,12 +1333,12 @@
         "category": "Unsaturated Zone",
         "docs": "zawadzkim.github.io/pySWAP/",
         "CI": 1,
-        "last_update": "2026-11-27T20:51:00",
+        "last_update": "2026-12-05T20:24:40",
         "pypi": "https://pypi.org/project/pyswap/",
         "doi_software": "https://doi.org/10.5281/zenodo.14884487",
         "doi_paper": "",
         "conda": "",
-        "version": "0.3.11",
+        "version": "0.3.12",
         "legacy": ""
     },
     "gwrefpy": {
