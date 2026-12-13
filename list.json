@@ -382,12 +382,12 @@
         "category": "Meteorological tools",
         "docs": "https://pysteps.readthedocs.io/en/stable/",
         "CI": 1,
-        "last_update": "2026-12-04T16:57:39",
+        "last_update": "2026-12-08T11:02:35",
         "pypi": "https://pypi.org/project/PySteps/",
         "doi_software": "https://zenodo.org/badge/latestdoi/140263418",
         "doi_paper": "https://doi.org/10.5194/gmd-12-4185-2019",
         "conda": "https://anaconda.org/conda-forge/PySteps",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "legacy": 0
     },
     "Evaporation": {
@@ -1011,12 +1011,12 @@
         "category": "Data Collection",
         "docs": "https://wetterdienst.readthedocs.io/",
         "CI": 0,
-        "last_update": "2026-11-28T17:02:30",
+        "last_update": "2026-12-09T11:11:27",
         "pypi": "https://pypi.org/project/Wetterdienst/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "https://anaconda.org/conda-forge/Wetterdienst",
-        "version": "0.203.0",
+        "version": "0.205.0",
         "legacy": ""
     },
     "Dataretrieval": {
