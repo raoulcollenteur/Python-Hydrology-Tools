@@ -1355,6 +1355,20 @@
         "version": "1.0.1",
         "legacy": ""
     },
+    "AquaScope": {
+        "description": "AquaScope fetches river discharge and water data from 39 data sources into one schema, with flood frequency analysis, monthly river status and exports to HEC-RAS, HEC-HMS, SWMM and MODFLOW 6.",
+        "url": "https://github.com/Rekin226/aquascope",
+        "category": "Data Collection",
+        "docs": "https://rekin226.github.io/aquascope/",
+        "CI": 1,
+        "last_update": "2026-12-13T14:20:39",
+        "pypi": "https://pypi.org/project/aquascope/",
+        "doi_software": "https://doi.org/10.5281/zenodo.21903143",
+        "doi_paper": "",
+        "conda": "",
+        "version": "1.6.0",
+        "legacy": ""
+    },
     "": {
         "description": "",
         "url": "",
