@@ -345,7 +345,7 @@
         "doi_software": "https://zenodo.org/badge/latestdoi/85334761",
         "doi_paper": "",
         "conda": "https://anaconda.org/conda-forge/Improver",
-        "version": "1.19.0",
+        "version": "1.20.0",
         "legacy": ""
     },
     "MetSim": {
@@ -648,12 +648,12 @@
         "category": "Evaluation",
         "docs": "https://hydrostats.readthedocs.io/en/stable/",
         "CI": 0,
-        "last_update": "2026-12-04T23:42:28",
+        "last_update": "2026-12-18T14:52:47",
         "pypi": "https://pypi.org/project/Hydrostats/",
         "doi_software": "",
         "doi_paper": "https://doi.org/10.3390/hydrology5040066",
         "conda": "https://anaconda.org/conda-forge/Hydrostats",
-        "version": "2.0.0",
+        "version": "2.0.1",
         "legacy": ""
     },
     "htimeseries": {
@@ -885,12 +885,12 @@
         "category": "Statistics",
         "docs": "https://climate-indices.readthedocs.io/en/latest/",
         "CI": 0,
-        "last_update": "2026-11-25T05:58:53",
+        "last_update": "2026-12-14T22:49:40",
         "pypi": "https://pypi.org/project/Climate-indices/",
         "doi_software": "",
         "doi_paper": "",
         "conda": "",
-        "version": "3.3.0",
+        "version": "3.4.0",
         "legacy": ""
     },
     "HydroLM": {
